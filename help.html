@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Get Help - MindCare</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= GENERAL ================= */
+body{
+    font-family: "Open Sans", Arial, sans-serif;
+    background-color: #fdfcf7;
+    color: #333;
+}
+
+/* ================= FLOATING NAVBAR ================= */
+.navbar{
+    background: linear-gradient(90deg, #9feebb, #92dae9);
+
+    /* floating effect */
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    z-index: 1000;
+
+    /* style upgrade */
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 10px 20px;
+}
+
+/* keep brand style */
+.navbar-brand{
+    font-weight: bold;
+    color: #1d3557 !important;
+}
+
+/* nav links */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 8px 15px;
+    border-radius: 10px;
+    color: #1d3557 !important;
+}
+
+/* floating hover animation */
+.navbar-nav .nav-link:hover {
+    background-color: white;
+    color: #00b4d8 !important;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+/* ================= SECTION TITLE ================= */
+.section-title{
+    color: #1d3557;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* ================= CARDS ================= */
+.card-custom{
+    background: white;
+    border: none;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-top: 5px solid #b7e4c7;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.card-custom:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* ================= LIST STYLE ================= */
+.list-group-item{
+    border: none;
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* ================= IMAGE STYLE ================= */
+img{
+    border-radius: 15px;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background: linear-gradient(90deg, #6ee297, #9ad3df);
+    color: #1d3557;
+    font-weight: bold;
+    margin-top: 60px;
+}
+
+body{
+    padding-top: 110px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">MindCare</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="self-care tips.html">Self-Care Tips</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="help.html">Get Help</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="container py-5">
+
+    <h2 class="section-title">Get Help / Mental Health Support</h2>
+
+    <!-- HOTLINES -->
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-4">
+            <div class="card-custom">
+                <h5>National Center for Mental Health</h5>
+                <p><strong>1553 / 0966-351-4518</strong></p>
+                <p>Free crisis support and mental health assistance in the Philippines.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-custom">
+                <h5>Hopeline PH</h5>
+                <p><strong>0917-558-4673</strong></p>
+                <p>Emotional support for people experiencing distress or anxiety.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-custom">
+                <h5>Department of Health</h5>
+                <p><strong>0917-899-8727</strong></p>
+                <p>Government mental health services and referral support.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- WHEN TO SEEK HELP -->
+    <h3 class="section-title">When to Seek Help</h3>
+
+    <div class="card-custom mb-5">
+        <ul class="mb-0">
+            <li>You feel overwhelmed for a long time</li>
+            <li>You lose interest in daily activities</li>
+            <li>You have trouble sleeping or eating</li>
+            <li>You feel hopeless or alone</li>
+        </ul>
+    </div>
+
+    <!-- GALLERY -->
+    <h3 class="section-title">Mental Health Gallery</h3>
+
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <img src="https://assets.zencare.co/2024/10/2.png"
+                 class="img-fluid shadow-sm"
+                 alt="Mental Health 1">
+        </div>
+
+        <div class="col-md-4">
+            <img src="https://static.vecteezy.com/system/resources/previews/067/728/322/non_2x/mental-health-t-shirt-positive-quote-typography-mental-health-awareness-illustration-self-love-art-vector.jpg"
+                 class="img-fluid shadow-sm"
+                 alt="Mental Health 3">
+        </div>
+
+        <div class="col-md-4">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/006/136/286/small/motivational-and-inspirational-quotes-set-for-mental-health-day-hand-drawn-letterings-design-elements-for-card-poster-print-vector.jpg"
+                 class="img-fluid shadow-sm"
+                 alt="Mental Health 2">
+        </div>
+
+        
+
+       <div class="col-md-4">
+            <img src="https://media.recovery.com/images/4c9ff61cebda3ce0e840243f039bf1d374c120fb-1600x900.png/mens-mental-health-awareness-month.png/?w=2000&fit=max&auto=format"
+                 class="img-fluid shadow-sm"
+                 alt="Mental Health 1">
+        </div>
+
+
+        <div class="col-md-4">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/mental-health-quotes-64e79e2515672.jpg?crop=1xw:1xh;center,top&resize=980:*"
+                 class="img-fluid shadow-sm"
+                 alt="Mental Health 1">
+        </div>
+        
+        <div class="col-md-4">
+            <img src="https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/63cfe6d4cbc6855b5c009eef_mental-health-quotes.jpg"
+                 class="img-fluid shadow-sm"
+                 alt="Mental Health 1">
+        </div>
+
+        
+
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center p-3">
+    <p class="mb-0">Student MindCare | Althea Tressha Mae Ducay</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

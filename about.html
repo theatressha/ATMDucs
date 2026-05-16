@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - MindCare</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* ================= GENERAL DESIGN ================= */
+body{
+    font-family: Arial, 'Open Sans', sans-serif;
+    background-color: #fdfdf8;
+    color: #333;
+}
+
+/* ================= FLOATING NAVBAR ================= */
+.navbar{
+    background: linear-gradient(90deg, #9feebb, #92dae9);
+
+    /* floating effect */
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    z-index: 1000;
+
+    /* style upgrade */
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 10px 20px;
+}
+
+/* keep brand style */
+.navbar-brand{
+    font-weight: bold;
+    color: #1d3557 !important;
+}
+
+/* nav links */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 8px 15px;
+    border-radius: 10px;
+    color: #1d3557 !important;
+}
+
+/* floating hover animation */
+.navbar-nav .nav-link:hover {
+    background-color: white;
+    color: #00b4d8 !important;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+/* ================= CONTENT ================= */
+.section-title{
+    color: #1d3557;
+    font-weight: bold;
+}
+
+.info-box{
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* ================= FLIP CARDS ================= */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 420px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    backface-visibility: hidden;
+    padding: 20px;
+}
+
+/* FRONT */
+.flip-card-front {
+    background: #ffffff;
+    border: 2px solid #caf0f8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* BACK */
+.flip-card-back {
+    background: #f1faee;
+    transform: rotateY(180deg);
+    overflow-y: auto;
+    border: 2px solid #b7e4c7;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.flip-card h4{
+    color: #0077b6;
+    font-weight: bold;
+}
+
+.flip-card h6{
+    color: #1d3557;
+    font-weight: bold;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background: linear-gradient(90deg, #6ee297, #9ad3df);
+    color: #1d3557;
+    font-weight: bold;
+}
+
+body{
+    padding-top: 110px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .flip-card{
+        height: 450px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    
+    <a class="navbar-brand" href="index.html">MindCare</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="self-care tips.html">Self-Care Tips</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="help.html">Get Help</a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="container py-5">
+
+    <!-- INTRODUCTION -->
+    <div class="info-box mb-5">
+        <h2 class="text-center mb-4 section-title">About Mental Health</h2>
+
+        <p>
+        Mental health is an important part of our overall well-being.
+        Understanding emotions, stress, and mental challenges helps us
+        build healthier habits and stronger relationships. 
+        </p>
+
+    </div>
+
+    <!-- FLIP CARDS -->
+    <div class="row">
+
+        <!-- Anxiety -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+
+                <div class="flip-card-inner">
+
+                    <!-- Front -->
+                    <div class="flip-card-front">
+                        <h4>😟 Anxiety</h4>
+
+                        <p class="text-center">
+                            Feeling worried, nervous, or fearful most of the time.
+                        </p>
+
+                        <p><strong>Click to flip</strong></p>
+                    </div>
+
+                    <!-- Back -->
+                    <div class="flip-card-back">
+                        <h6>Possible Causes:</h6>
+
+                        <ul>
+                            <li>School pressure or deadlines</li>
+                            <li>Family or relationship problems</li>
+                            <li>Fear of failure</li>
+                            <li>Lack of sleep and stress</li>
+                        </ul>
+
+                        <h6>How to Manage Anxiety:</h6>
+
+                        <ul>
+                            <li>Practice deep breathing exercises.</li>
+                            <li>Get enough sleep and rest.</li>
+                            <li>Avoid too much caffeine.</li>
+                            <li>Talk to trusted friends.</li>
+                            <li>Try meditation activities.</li>
+                            <li>Take breaks when feeling overwhelmed.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Depression -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+
+                <div class="flip-card-inner">
+
+                    <!-- Front -->
+                    <div class="flip-card-front">
+                        <h4>💙 Depression</h4>
+
+                        <p class="text-center">
+                            Feeling sad, hopeless, tired, or losing interest in activities.
+                        </p>
+
+                        <p><strong>Click to flip</strong></p>
+                    </div>
+
+                    <!-- Back -->
+                    <div class="flip-card-back">
+
+                        <h6>Possible Causes:</h6>
+
+                        <ul>
+                            <li>Long-term stress</li>
+                            <li>Loss of motivation</li>
+                            <li>Personal struggles or trauma</li>
+                            <li>Isolation from others</li>
+                        </ul>
+
+                        <h6>How to Manage Depression:</h6>
+
+                        <ul>
+                            <li>Stay connected with supportive people.</li>
+                            <li>Exercise regularly.</li>
+                            <li>Set small daily goals.</li>
+                            <li>Eat healthy and maintain routines.</li>
+                            <li>Seek professional help when needed.</li>
+                            <li>Spend time doing activities you enjoy.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Stress -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+
+                <div class="flip-card-inner">
+
+                    <!-- Front -->
+                    <div class="flip-card-front">
+                        <h4>📚 Stress</h4>
+
+                        <p class="text-center">
+                            Feeling overwhelmed because of school, work, or life pressure.
+                        </p>
+
+                        <p><strong>Click to flip</strong></p>
+                    </div>
+
+                    <!-- Back -->
+                    <div class="flip-card-back">
+
+                        <h6>Possible Causes:</h6>
+
+                        <ul>
+                            <li>Heavy workload</li>
+                            <li>Poor time management</li>
+                            <li>Pressure from responsibilities</li>
+                            <li>Too many commitments</li>
+                        </ul>
+
+                        <h6>How to Manage Stress:</h6>
+
+                        <ul>
+                            <li>Manage your time properly.</li>
+                            <li>Take short study breaks.</li>
+                            <li>Listen to music or do hobbies.</li>
+                            <li>Exercise regularly.</li>
+                            <li>Avoid overloading yourself with tasks.</li>
+                            <li>Practice relaxation techniques.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Burnout -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+
+                <div class="flip-card-inner">
+
+                    <!-- Front -->
+                    <div class="flip-card-front">
+                        <h4>🔥 Burnout</h4>
+
+                        <p class="text-center">
+                            Feeling emotionally and physically exhausted from long-term stress.
+                        </p>
+
+                        <p><strong>Click to flip</strong></p>
+                    </div>
+
+                    <!-- Back -->
+                    <div class="flip-card-back">
+
+                        <h6>Possible Causes:</h6>
+
+                        <ul>
+                            <li>Too much work without rest</li>
+                            <li>Lack of balance in life</li>
+                            <li>Continuous pressure</li>
+                            <li>Insufficient sleep</li>
+                        </ul>
+
+                        <h6>How to Manage Burnout:</h6>
+
+                        <ul>
+                            <li>Take time to rest and recharge.</li>
+                            <li>Set healthy boundaries.</li>
+                            <li>Balance school and personal life.</li>
+                            <li>Get enough sleep every night.</li>
+                            <li>Ask for help when responsibilities feel heavy.</li>
+                            <li>Spend time relaxing and recovering.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center p-3">
+    <p class="mb-0"> Student MindCare | Althea Tressha Mae Ducay</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

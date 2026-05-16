@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self-Care Tips - MindCare</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* ================= GENERAL STYLE ================= */
+body{
+    background: #fdfcf7;
+    font-family: Arial, 'Open Sans', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================= FLOATING NAVBAR ================= */
+.navbar{
+    background: linear-gradient(90deg, #9feebb, #92dae9);
+
+    /* floating effect */
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    z-index: 1000;
+
+    /* style upgrade */
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 10px 20px;
+}
+
+/* keep brand style */
+.navbar-brand{
+    font-weight: bold;
+    color: #1d3557 !important;
+}
+
+/* nav links */
+.navbar-nav .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 8px 15px;
+    border-radius: 10px;
+    color: #1d3557 !important;
+}
+
+/* floating hover animation */
+.navbar-nav .nav-link:hover {
+    background-color: white;
+    color: #00b4d8 !important;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+/* ================= SECTION TITLE ================= */
+.section-title{
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 40px;
+}
+
+/* ================= CARD DESIGN ================= */
+.tip-card{
+    border: none;
+    border-radius: 22px;
+    transition: 0.3s ease;
+    height: 100%;
+    background: white;
+    border-top: 6px solid #b7e4c7;
+}
+
+.tip-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.tip-card h4{
+    color: #0077b6;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.tip-card ul{
+    padding-left: 20px;
+}
+
+/* ================= INTRO BOX ================= */
+.intro-box{
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    margin-top: 50px;
+    background: linear-gradient(90deg, #6ee297, #9ad3df);
+    color: #1d3557;
+    font-weight: bold;
+}
+
+body{
+    padding-top: 110px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media(max-width:768px){
+
+    .hero{
+        padding: 80px 20px;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    .tip-card{
+        margin-bottom: 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    
+    <a class="navbar-brand fw-bold" href="index.html">MindCare</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="self-care tips.html">Self-Care Tips</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="help.html">Get Help</a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="container py-5">
+
+    <!-- INTRODUCTION -->
+    <div class="intro-box">
+        <h2 class="section-title">Practical Self-Care Tips</h2>
+
+        <p>
+            Self-care helps improve emotional well-being, reduce stress,
+            and maintain a healthier lifestyle. Simple daily habits can
+            make a positive difference in both mental and physical health.
+        </p>
+    </div>
+
+    <!-- CARDS -->
+    <div class="row g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card tip-card shadow p-4">
+                <h4>🧘 Breathing Exercises</h4>
+
+                <ul>
+                    <li>Take slow deep breaths for 5 minutes.</li>
+
+                    <li>
+                        Try the 4-4-4 method:
+                        <br>
+                        Inhale for 4 seconds,
+                        hold for 4 seconds,
+                        exhale for 4 seconds.
+                    </li>
+
+                    <li>
+                        Practice breathing before exams or stressful situations.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card tip-card shadow p-4">
+                <h4>⏰ Time Management</h4>
+
+                <ul>
+                    <li>Create a daily schedule.</li>
+                    <li>Break large tasks into smaller steps.</li>
+                    <li>Use timers while studying.</li>
+                    <li>Avoid procrastination by starting early.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card tip-card shadow p-4">
+                <h4>🥗 Healthy Lifestyle Habits</h4>
+
+                <ul>
+                    <li>Eat balanced and healthy meals.</li>
+                    <li>Drink enough water daily.</li>
+                    <li>Exercise regularly to reduce stress.</li>
+                    <li>Get 7–8 hours of sleep every night.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card tip-card shadow p-4">
+                <h4>📱 Digital Wellness</h4>
+
+                <ul>
+                    <li>Limit social media usage.</li>
+                    <li>Take screen breaks every hour.</li>
+                    <li>Avoid using gadgets before sleeping.</li>
+                    <li>Spend more time outdoors.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card tip-card shadow p-4">
+                <h4>💬 Emotional Support</h4>
+
+                <ul>
+                    <li>Talk to trusted friends or family.</li>
+                    <li>Write your thoughts in a journal.</li>
+                    <li>Ask for help when needed.</li>
+                    <li>Practice positive self-talk.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card tip-card shadow p-4">
+                <h4>🎯 Daily Self-Care</h4>
+
+                <ul>
+                    <li>Take short breaks while studying.</li>
+                    <li>Listen to relaxing music.</li>
+                    <li>Do hobbies you enjoy.</li>
+                    <li>Stay organized and plan ahead.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center p-3">
+    <p class="mb-0">
+        Student MindCare | Althea Tressha Mae Ducay
+    </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
